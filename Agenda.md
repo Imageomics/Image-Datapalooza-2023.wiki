@@ -5,9 +5,9 @@ _This is currently in draft stage and still developing. Input welcome, please us
 | Time | Activity | Lead |
 |------|----------|------|
 | 8:00am | _Arrival and getting set up_
-| 8:15 | Welcome | Hilmar
+| 8:15 | Welcome | Hilmar Lapp, Diane Boghrat
 | 8:30 | Keynote and Data Stories | Chuck Stewart (RPI)<br/>Jenna Kline (OSU)<br/>Amber York (BCO-DMO @ WHOI)<br/>Nicky Nicholson (Royal Botanic Gardens, Kew)
-| 9:10 | Intros: one minute per person | Everyone (be prepared)
+| 9:10 | Intros: one minute per person | _Everyone_ (be prepared)
 | 9:50 | Icebreaker | Dom Jebbia
 | 10:20 | _Coffee Break_
 | 10:30 | [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) group pitches, part 1
