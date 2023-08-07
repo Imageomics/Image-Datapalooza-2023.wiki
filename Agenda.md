@@ -6,7 +6,7 @@ _This is currently in draft stage and still developing. Input welcome, please us
 |------|----------|------|
 | 8:00am | _Arrival and getting set up_
 | 8:15 | Welcome | Hilmar
-| 8:30 | Keynote and Data Stories | 
+| 8:30 | Keynote and Data Stories | Chuck Stewart (RPI)<br/>Jenna Kline (OSU)<br/>Amber York (BCO-DMO @ WHOI)<br/>Nicky Nicholson (Royal Botanic Gardens, Kew)
 | 9:10 | Intros: one minute per person | Everyone (be prepared)
 | 9:50 | Icebreaker | Dom Jebbia
 | 10:20 | _Coffee Break_
