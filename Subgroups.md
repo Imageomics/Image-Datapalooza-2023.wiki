@@ -47,12 +47,27 @@ _Short description of the rationale and objective for your subgroup. You can inc
 
 _Document and/or link outcomes or results here when accomplished._
 
-## Subgroup 5: _Short title of your subgroup here_
 
-_Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists._
+## Subgroup 58: _Land coverage data exploration for inaturalist image locations_
 
-* Goal: _Enumerate and describe the goals of your subgroup_ 
-* Members: _Enumerate the members of your subgroup (full or part-time)_
+Extend information from inaturalist with the additional data about the surrounding location.
+
+Development includes creation of an addon that can work independently to the existing [Andromeda](https://andromeda.imageomics.org/) data exploration application . This addon will merge data from inaturalist for species occurrence locations with data from [CropScapes](https://nassgeodata.gmu.edu/CropScape/) dynamically.
+
+* Goal:
+    - Dynamic data exploration to provide surrounding context for species occurances
+    - Inclusion of two spatial scales: local (~1/2 mile tiles) and broad (~2 mile tiles)
+    - Initial inclusion of timescale of 2022 with possibility of including additional years.
+    - Identify informatics challenges with integrating existing infrastructure and data formats.
+    - Develop a data dictionary
+    - If time allows evaluate additional data sources to integrate (e.g. RGB and near-infrared bands)
+
+* Members:
+    - Leanna House
+    - Ikenna Onyekwelu
+    - John Bradley
+    - Preetika Kaur
+    - Amber York
 
 _Document and/or link outcomes or results here when accomplished._
 
