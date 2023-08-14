@@ -20,7 +20,7 @@ _Document and/or link outcomes or results here when accomplished._
 
 ## Subgroup 3: _Marmoset Hybrid Classification_
 
-_Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists._
+Hybrid marmosets are being released in areas causing damage to the native marmosets population in the local ecosystem. Identification of these hybrids are vital to protecting the local endangered species of marmosets. We aim to train state of the art image classification models to classify hybrid marmosets from parent marmoset species. The project would involve image annotation, color standardization, model training, and mobile app creation.
 
 * Goal: To train a classification model to distinguish hybrid marmosets from parent species.
 * Members: 
