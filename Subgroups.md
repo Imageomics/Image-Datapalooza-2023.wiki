@@ -29,7 +29,7 @@ _Short description of the rationale and objective for your subgroup. You can inc
     - Elizabeth Campolongo
     - Sydney K. Decker
 
-_Document and/or link outcomes or results here when accomplished._
+[Brainstorming Document](https://docs.google.com/document/d/1CeEDhRyxwQu5mbp73HsoUpyK6P3JiLN-aAGY8eu8UE4/edit#heading=h.tg115rxlvixd)
 
 ## Subgroup 4: _Short title of your subgroup here_
 
