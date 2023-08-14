@@ -18,12 +18,16 @@ _Short description of the rationale and objective for your subgroup. You can inc
 
 _Document and/or link outcomes or results here when accomplished._
 
-## Subgroup 3: _Short title of your subgroup here_
+## Subgroup 3: _Marmoset Hybrid Classification_
 
 _Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists._
 
-* Goal: _Enumerate and describe the goals of your subgroup_ 
-* Members: _Enumerate the members of your subgroup (full or part-time)_
+* Goal: To train a classification model to distinguish hybrid marmosets from parent species.
+* Members: 
+    - Joanna Malukiewicz
+    - David Carlyn
+    - Elizabeth Campolongo
+    - Sydney K. Decker
 
 _Document and/or link outcomes or results here when accomplished._
 
@@ -54,12 +58,16 @@ _Short description of the rationale and objective for your subgroup. You can inc
 
 _Document and/or link outcomes or results here when accomplished._
 
-## Subgroup 7: _Short title of your subgroup here_
+## Subgroup 7: _Data Dashboard_
 
 _Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists._
 
-* Goal: _Enumerate and describe the goals of your subgroup_ 
-* Members: _Enumerate the members of your subgroup (full or part-time)_
+* Goal: Add more traits or generalize to expand usage. 
+* Members: 
+    - Elizabeth Campolongo
+    - Sydney K. Decker
+    - Joanna Malukiewicz
+    - David Carlyn
 
 _Document and/or link outcomes or results here when accomplished._
 
