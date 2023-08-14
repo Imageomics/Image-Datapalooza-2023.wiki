@@ -63,12 +63,12 @@ _Short description of the rationale and objective for your subgroup. You can inc
 
 _Document and/or link outcomes or results here when accomplished._
 
-## Subgroup 8: _Short title of your subgroup here_
+## Subgroup 8: _CLIP-model training suitable dataset from species description figure images_
 
-_Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists._
+The Plazi project has accumulated a large repository of figures and figure captions from species description publications. However, figure captions typically consist of multiple subcaptions, each of which describes a different subfigure. The figures are images consisting of multiple subfigures. In theory, these high-quality biodiversity specimen images with associated textual description (of species, and often occurrence location and/or notable traits shown in the (sub)figure) could be very valuable for CLIP model training for biology, but for this to be effective, we need pairs of text descriptions that describe only one image (as a subfigure), and one subfigure image.
 
 * Goal: _Enumerate and describe the goals of your subgroup_ 
-* Members: _Enumerate the members of your subgroup (full or part-time)_
+* Members: Jim Balhoff (remote), Hilmar Lapp
 
 _Document and/or link outcomes or results here when accomplished._
 
