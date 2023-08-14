@@ -12,6 +12,7 @@ _Document and/or link outcomes or results here when accomplished._
 ## Subgroup 2: _Kenyan Animal Behavior from Drone Video_
 
 _Use existing annotated drone footage and telemetry data to optimize drone missions to improve the quality of the data collected._
+[KABR Dataset](https://dirtmaxim.github.io/kabr/)
 
 * Goals: 
 1. Stitch together annotated mini-scenes with corresponding telemetry data_ 
