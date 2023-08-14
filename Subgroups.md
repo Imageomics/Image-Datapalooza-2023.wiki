@@ -9,12 +9,19 @@ _Short description of the rationale and objective for your subgroup. You can inc
 
 _Document and/or link outcomes or results here when accomplished._
 
-## Subgroup 2: _Short title of your subgroup here_
+## Subgroup 2: _Kenyan Animal Behavior from Drone Video_
 
-_Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists._
+_Use existing annotated drone footage and telemetry data to optimize drone missions to improve the quality of the data collected._
 
-* Goal: _Enumerate and describe the goals of your subgroup_ 
-* Members: _Enumerate the members of your subgroup (full or part-time)_
+* Goals: 
+1. Stitch together annotated mini-scenes with corresponding telemetry data_ 
+2. Examine relationship between altitude and behavior
+3. Determine best altitude, speed, and angle to collect behavior data and individual id photos.
+4. Examine how different groups (species, sex, age) group together, measured by centroid size.
+5. Calculate distance between animals and drone
+6. TBD
+
+* Members: Jenna, Otto, Douglas, Matt, Arnab, Andrew, Kelly, Chuck, Maksim
 
 _Document and/or link outcomes or results here when accomplished._
 
