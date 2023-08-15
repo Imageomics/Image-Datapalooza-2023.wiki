@@ -5,7 +5,12 @@ Please document your subgroup(s) here, following the template.
 _Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists._
 
 * Goal: _Enumerate and describe the goals of your subgroup_ 
-* Members: _Nate, Hsun-Yi, Rumeli, Sriram, Amy_
+* Members:  
+    - Nathaniel Shoobs
+    - Hsun-Yi Hsieh
+    - Rumali Perera
+    - Sriram Vijendran
+    - Amy Cogswell
 
 _Document and/or link outcomes or results here when accomplished._
 
