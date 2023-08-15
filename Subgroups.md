@@ -88,16 +88,17 @@ _Document and/or link outcomes or results here when accomplished._
 
 ## Subgroup 7: _Data Dashboard_
 
-_Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists._
+The [Data Dashboard](https://huggingface.co/spaces/imageomics/dashboard-prototype) ([GitHub](https://github.com/Imageomics/dashboard-prototype)) is designed for usage with animals (in particular those with subspecies or potential hybrids, eg., butterflies). To be a more generalized tool for use by other domain scientists, the feature requirements (documented [here](https://github.com/Imageomics/dashboard-prototype#how-it-works)) should be generalized or added to. There are also ways the current functionality could be increased. By using it to analyze different datasets, these potential improvements or shortcomings can be identified, so they can be addressed.
 
-* Goal: Add more traits or generalize to expand usage. 
+* Goal: Add more traits or generalize to expand usage of the [Data Dashboard](https://huggingface.co/spaces/imageomics/dashboard-prototype). 
 * Members: 
     - Elizabeth Campolongo
     - Sydney K. Decker
     - Joanna Malukiewicz
     - David Carlyn
+    - Dom Jebbia
 
-_Document and/or link outcomes or results here when accomplished._
+[Telemetry Dashboard Prototype](https://huggingface.co/spaces/imageomics/telemetry-dashboard) is a newly created application (particularly for analysis of the KABR telemetry data, however it only requires `lat` and `lon` columns). This was [forked](https://github.com/Imageomics/telemetry-dashboard) from the original dashboard.
 
 ## Subgroup 8: _CLIP-model training suitable dataset from species description figure images_
 
