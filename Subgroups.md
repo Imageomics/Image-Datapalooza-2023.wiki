@@ -75,7 +75,9 @@ Development includes creation of an addon that can work independently to the exi
     - Preetika Kaur
     - Amber York
 
-_Document and/or link outcomes or results here when accomplished._
+Product links:
+* github repo: https://github.com/Imageomics/LatLonCover
+* huggingface app: https://huggingface.co/spaces/imageomics/LatLonCover
 
 ## Subgroup 6: Simulating Raw Evolutionary Data in Blender
 
