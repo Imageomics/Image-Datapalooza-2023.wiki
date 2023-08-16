@@ -108,7 +108,7 @@ _Outcomes/Results:_
 The Plazi project has accumulated a large repository of figures and figure captions from species description publications. However, figure captions typically consist of multiple subcaptions, each of which describes a different subfigure. The figures are images consisting of multiple subfigures. In theory, these high-quality biodiversity specimen images with associated textual description (of species, and often occurrence location and/or notable traits shown in the (sub)figure) could be very valuable for CLIP model training for biology, but for this to be effective, we need pairs of text descriptions that describe only one image (as a subfigure), and one subfigure image.
 
 * Goal: _Enumerate and describe the goals of your subgroup_ 
-* Members: Jim Balhoff (remote), Hilmar Lapp
+* Members: Jim Balhoff (remote), Hilmar Lapp, Nicky Nicolson
 
 _Document and/or link outcomes or results here when accomplished._
 
