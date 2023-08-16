@@ -89,7 +89,7 @@ A number of deep learning models have been developed to automate evolutionary ch
     - Mason Linscott
     - Anna Lewkowicz
 
-_Document and/or link outcomes or results here when accomplished._
+Project files, segmented images, and link to the complete 6432 image dataset: <https://github.com/mason-linscott/Snailpalazooa2023/tree/main>.
 
 ## Subgroup 7: _Data Dashboard_
 
