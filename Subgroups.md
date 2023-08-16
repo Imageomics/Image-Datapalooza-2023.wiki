@@ -78,6 +78,7 @@ Development includes creation of an addon that can work independently to the exi
 Product links:
 * github repo: https://github.com/Imageomics/LatLonCover
 * huggingface app: https://huggingface.co/spaces/imageomics/LatLonCover
+* iNaturalist group for observations: https://www.inaturalist.org/observations/export?projects=image-datapolooza-2023
 
 ## Subgroup 6: Simulating Raw Evolutionary Data in Blender
 
