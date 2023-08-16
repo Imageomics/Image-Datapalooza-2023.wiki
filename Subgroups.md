@@ -106,6 +106,7 @@ The [Data Dashboard](https://huggingface.co/spaces/imageomics/dashboard-prototyp
 _Outcomes/Results:_
 * [Telemetry Dashboard Prototype](https://huggingface.co/spaces/imageomics/telemetry-dashboard) is a newly created application (particularly for analysis of the KABR telemetry data, however it only requires `lat` and `lon` columns). This was [forked](https://github.com/Imageomics/telemetry-dashboard) from the original dashboard.
 * Identification of issue with improperly formatted latitude or longitude values breaking the map (documented [here](https://github.com/Imageomics/dashboard-prototype/issues/48)).
+* Added geographic features to map using ArcGIS World Imagery basemap. This update is live on the [dev-dashboard](https://huggingface.co/spaces/imageomics/dev-dashboard).
 
 
 ## Subgroup 8: _CLIP-model training suitable dataset from species description figure images_
