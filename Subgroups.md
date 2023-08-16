@@ -77,12 +77,15 @@ Development includes creation of an addon that can work independently to the exi
 
 _Document and/or link outcomes or results here when accomplished._
 
-## Subgroup 6: _Short title of your subgroup here_
+## Subgroup 6: Simulating Raw Evolutionary Data in Blender
 
-_Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists._
+A number of deep learning models have been developed to automate evolutionary character construction from images. However, many confounding factors can lead to the expressed traits in a clade, and it can be difficult to interpret whether or not our algorithms are appropriately untangling these effects, and if they are, how we can use them to address biological questions. Because of this, we are using the 3D modeling software Blender to simulate evolution on 3D models under known processes, that we can then render images of and train a neural network on, to probe if it is truly able to disentangle the processes we are interested in from noise/confounders.
 
-* Goal: _Enumerate and describe the goals of your subgroup_ 
-* Members: _Enumerate the members of your subgroup (full or part-time)_
+* Goal: Simulate a set of images under a known process that can be used to explore scientific interpretability with machine learning models
+* Members: 
+    - Caleb Charpentier
+    - Mason Linscott
+    - Anna Lewkowicz
 
 _Document and/or link outcomes or results here when accomplished._
 
