@@ -43,6 +43,7 @@ Hybrid marmosets are being released in areas causing damage to the native marmos
     - Sydney K. Decker
 
 [Brainstorming Document](https://docs.google.com/document/d/1CeEDhRyxwQu5mbp73HsoUpyK6P3JiLN-aAGY8eu8UE4/edit#heading=h.tg115rxlvixd)
+[Github](https://github.com/Imageomics/marmosets-hybrid-classification)
 
 ## Subgroup 4: _Short title of your subgroup here_
 
