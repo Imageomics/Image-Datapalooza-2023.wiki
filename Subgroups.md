@@ -4,7 +4,7 @@ Please document your subgroup(s) here, following the template.
 
 _Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists._
 
-* Goal: _Enumerate and describe the goals of your subgroup_ 
+* Goal: Partition images of specimen-filled drawers and extract text from specimen's catalog card
 * Members:  
     - Nathaniel Shoobs
     - Hsun-Yi Hsieh
