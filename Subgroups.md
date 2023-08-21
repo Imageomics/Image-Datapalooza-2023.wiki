@@ -16,7 +16,7 @@ _Document and/or link outcomes or results here when accomplished._
 
 ## Subgroup 2: _Kenyan Animal Behavior from Drone Video_
 
-_Use existing annotated drone footage and telemetry data to optimize drone missions to improve the quality of the data collected._
+_Use existing annotated drone footage and telemetry data to optimize drone missions to improve the quality of the data collected.
 [KABR Dataset](https://dirtmaxim.github.io/kabr/)
 
 * Goals: 
@@ -27,7 +27,7 @@ _Use existing annotated drone footage and telemetry data to optimize drone missi
 5. Calculate distance between animals and drone
 6. TBD
 
-* Members: Jenna, Otto, Douglas, Matt, Arnab, Andrew, Kelly, Chuck, Maksim
+* Members: Jenna, Otto, Douglas, Matt, Arnab, Andrew, Kelly, Chuck, Maksim, Namrata
 
 _Document and/or link outcomes or results here when accomplished._
 
