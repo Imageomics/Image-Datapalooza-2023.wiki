@@ -1,5 +1,3 @@
-_This is currently in draft stage and still developing. Input welcome, please use the [issue tracker](https://github.com/Imageomics/Image-Datapalooza-2023/issues)._
-
 ## Day 1 (Aug 14)
 
 | Time | Activity | Lead |
