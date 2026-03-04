@@ -1,6 +1,7 @@
 Welcome to the Image Datapalooza 2023 wiki!
 
-## Image Datapalooza 2023: Tackling ML-ready image and video datasets for science
+## Image Datapalooza 2023: Tackling ML-ready image and video datasets for science 
+[![DOI](https://zenodo.org/badge/647846144.svg)](https://doi.org/10.5281/zenodo.16755893)
 
 <img src="https://raw.githubusercontent.com/Imageomics/Image-Datapalooza-2023/main/Image_Datapalooza.png" width="50%" align="right"/>
 
